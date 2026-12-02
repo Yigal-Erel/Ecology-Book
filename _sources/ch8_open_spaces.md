@@ -4,7 +4,7 @@
 "Climb the mountains and get their good tidings.<br>Nature\'s peace will flow into you as sunshine flows into trees.<br>The winds will blow their own freshness into you,<br>and the storms their energy,<br>while cares will drop away from you like the leaves of Autumn."<br>John Muir, The Mountains of California
 :::
 
-# 8. פגיעה בשטחים פתוחים
+# 8. פגיעה בשטחים פתוחים וקרקעות
 
 שטחים פתוחים הם שטחים שאינם מיושבים, אין בהם פעילות חקלאית או תעשייתית
 והם משמרים במידה מסוימת את מצב הביוטה לפני התערבות האדם. שטח היבשות הוא
