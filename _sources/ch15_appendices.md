@@ -23,7 +23,7 @@
 - The **Basel** Convention on the control of transboundary movements of
   hazardous wastes and their disposal, 1989 - <https://www.basel.int/>
 
-- **UNFCCO** (The United Nations Framework Convention on Climate
+- **UNFCCC** (The United Nations Framework Convention on Climate
   Change), The **Rio** Conventions (The Interconnected Challenges of
   Climate Change, Desertification and Biodiversity Loss), 1992 -
   <https://unfccc.int/process-and-meetings/the-rio-conventions>
@@ -42,7 +42,8 @@
   <https://www.informea.org/en/goals/aichi-targets>
 
 - **UNFCCO**, The **Paris** Agreement, 2015 --
-  <https://unfccc.int/process-and-meetings/the-paris-agreement>
+  <https://unfccc.int/process-and-meetings/the-paris-agreement>, COP31 -
+  <https://enb.iisd.org/antalya-un-climate-change-conference-cop31-daily-report-14nov2026>
 
 - **UNEP** (United Nations Environment Programme), UNEP@50 **Nairobi**
   (Strengthening UNEP for the implementation of the environmental
@@ -53,20 +54,20 @@
   <https://www.unep.org/un-biodiversity-conference-cop-15>
 
 - The UN Convention on the **Law of the Sea**, 2023
-  <https://www.un.org/bbnj/sites/www.un.org.bbnj/files/draft_agreement_advanced_unedited_for_posting_v1.pdf>
+  <https://www.un.org/bbnjagreement/en>
 
 - **UNFCCO**, **Dubai**, COP28 2023 - <https://unfccc.int/>
-
-- **UN Convention to Combat Desertification** (UNCCD), 2024: The primary
-  international agreement addressing land degradation, desertification,
-  and drought -
-  <https://www.unccd.int/sites/default/files/2024-12/P235777-01_SPI_SLUS_WEB.pdf>
 
 - **Plastics Treaty Negotiations,** Intergovernmental Negotiating
   Committee -- INC, 2025: Developing an international legally binding
   instrument to end plastic pollution, including in the marine
   environment, covering the full lifecycle of plastics -
-  <https://packagingeurope.com/news/next-global-plastics-treaty-meeting-will-be-held-in-geneva-unep-confirms/12552.article>
+  <https://www.unep.org/en/inc-plastic-pollution>
+
+- The UN Convention to Combat Desertification **(UNCCD)** --
+  Ulaanbaatar, Mongolia 2026: The primary international agreement
+  addressing land degradation, desertification, and drought -
+  <https://www.fao.org/mountain-partnership/news/newsroom/news-detail/unccd-cop17-concludes-in-mongolia-with-strengthened-commitments-to-pastoralists--rangelands-and-fragile-ecosystems/en>
 
 ## 15.2 דמויות מעוררות השראה במחקר ובתנועה הסביבתית
 
@@ -206,14 +207,14 @@
   the use of exhaustible resources by groups of people (communities,
   cooperatives, trusts, trade unions) can be rational and prevent
   depletion of the resource without either state intervention or markets
-  with private property.
+  with private property. <https://en.wikipedia.org/wiki/Elinor_Ostrom>
 
-- **Jane M. Goodall** -- Goodall (born 1934) is an English primatologist
-  and anthropologist. She is considered the world\'s foremost expert on
-  chimpanzees, after 60 years\' studying the social and family
-  interactions of wild chimpanzees. Goodall first went to Gombe Stream
-  National Park in Tanzania to observe its chimpanzees in 1960.
-  <https://en.wikipedia.org/wiki/Jane_Goodall>
+- **Jane M. Goodall** -- Goodall (1934 - 2025) was an English
+  primatologist and anthropologist. She is considered the world\'s
+  foremost expert on chimpanzees, after 60 years\' studying the social
+  and family interactions of wild chimpanzees. Goodall first went to
+  Gombe Stream National Park in Tanzania to observe its chimpanzees
+  in 1960. <https://en.wikipedia.org/wiki/Jane_Goodall>
 
 - **Herman E. Daly** - Daly (1938 -- 2022) was an American ecological
   and Georgist economist. He is closely associated with theories of a
@@ -239,7 +240,7 @@
   occasions leading to his arrest.
   <https://en.wikipedia.org/wiki/James_Hansen>
 
-- **Denis L. Meadows** -- Meadows (born 1942) is an American scientist
+- **Dennis L. Meadows** -- Meadows (born 1942) is an American scientist
   and emeritus professor of systems management. He is known as a
   coauthor of The Limits to Growth. From 1970 to 1972 he was director of
   the \"Club of Rome Project on the Predicament of Mankind\".
@@ -320,7 +321,7 @@
   writer who served as the 26th president of the United States from 1901
   to 1909. Roosevelt prioritized conservation and established national
   parks, forests, and monuments to preserve the nation\'s natural
-  resources. <https://en.wikipedia.org/wiki/Theodore_Roosevelt>)
+  resources. <https://en.wikipedia.org/wiki/Theodore_Roosevelt>
 
 - **Luther Standing Bear** - Standing Bear (1868 - 1939) was a Sicangu
   and Oglala Lakota author, educator, philosopher, and actor. He worked
@@ -331,8 +332,8 @@
   nature. His commentaries have become part of college-level reading
   lists in anthropology, literature, history, and philosophy. They
   constitute a legacy and treasury of Native American thought
-  (https://matadornetwork.com/change/10-quotes-sioux-indian-chief-will-make-question-everything-modern-culture/).
-  https://en.wikipedia.org/wiki/Luther_Standing_Bear
+  (<https://matadornetwork.com/change/10-quotes-sioux-indian-chief-will-make-question-everything-modern-culture/>).
+  <https://en.wikipedia.org/wiki/Luther_Standing_Bear>
 
 - **Irving H. Stowe** - Stowe (1915 -- 1974) was a Yale lawyer,
   activist, and a founder of Greenpeace. He was named one of the \"BAM
@@ -453,10 +454,10 @@
 
 - **אלון טל** - טל (נולד 1960 בשם אלברט רוזנטל) היה בין המייסדים של מספר
   ארגונים סביבתיים לרבות \"אדם טבע ודין\", \"מכון הערבה ללימודי הסביבה\"
-  ו\"צפוף -- הפורום לאוכלוסייה סביבה וחברה\". ב-1995 היה ממייסדי הארגון
-  \"ידידי כדור הארץ מזרח תיכון\" (אקופיס). טל הוא בין הראשונים בקרב
-  פעילי הסביבה בישראל שיצאו נגד גידול האוכלוסייה בישראל וטענו שהיא בעיה
-  חברתית וסביבתית. טל חוקר ומקדם שיתוף פעולה סביבתי חוצה גבולות בין
+  ו\"צפוף -- הפורום לאוכלוסייה סביבה וחברה\". בשנת 1995 היה ממייסדי
+  הארגון \"ידידי כדור הארץ מזרח תיכון\" (אקופיס). טל הוא בין הראשונים
+  בקרב פעילי הסביבה בישראל שיצאו נגד גידול האוכלוסייה בישראל וטענו שהיא
+  בעיה חברתית וסביבתית. טל חוקר ומקדם שיתוף פעולה סביבתי חוצה גבולות בין
   ישראל לשכניה.
 
 <https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%95%D7%9F_%D7%98%D7%9C>

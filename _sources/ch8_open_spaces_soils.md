@@ -64,7 +64,7 @@ name: fig 8-1
 ---
 איור 8.1: חלוקת סוגים ושימושים של שטח היבשות.
 
-מקור - Making Peace with Nature (2021) https://www.unep.org/resources/making-peace-nature; ©, Reprinted with permission.
+מקור – Making Peace with Nature (2021) https://www.unep.org/resources/making-peace-nature; ©, Reprinted with permission.
 ```
 
 ```{figure} media/8_2.jpg
@@ -74,8 +74,12 @@ name: fig 8-2
 ---
 איור 8.2: השפעה של בני האדם על השטחים הפתוחים בכל היבשות: (a) מִדְרך אקולוגי, (b) סחיפת קרקעות, (c) החלק היחסי של חקלאות ביצרנות הראשונית, (d) נפיצות מינים מקוריים של צמחים.
 
-מקור – Making Peace with Nature (2021) <https://www.unep.org/resources/making-peace-nature>; ©; Reprinted with permission.
+מקור - Making Peace with Nature (2021) https://www.unep.org/resources/making-peace-nature ©; Reprinted with permission.
 ```
+
+Making Peace with Nature (2021)
+<https://www.unep.org/resources/making-peace-nature>; ©; Reprinted with
+permission.
 
 ## 8.2 פגיעה בשטחים פתוחים ובמגוון הביולוגי
 
@@ -143,7 +147,7 @@ name: fig 8-3
 ---
 איור 8.3: הקשרים הרב-כיווניים בין שינויי אקלים, פגיעה בשטחים פתוחים וירידה במגוון המינים והשפעתם על איכות החיים של בני אדם.
 
-מקור - Making Peace with Nature(2021)  https://www.unep.org/resources/making-peace-nature; ©; Reprinted with permission.
+מקור – Making Peace with Nature(2021)  https://www.unep.org/resources/making-peace-nature; ©; Reprinted with permission.
 ```
 
 ## 8.4 יערות
@@ -239,7 +243,7 @@ Hectare = 0.01 km^2^
 height: 400px
 name: fig 8-5
 ---
-איור 8.5: קצב בירוא היערות בעבר ובהווה, והקצב הדרוש עד שנת 2030 על מנת לעמוד ביעד של התחממות גלובלית מירבית של 1.5 מעלות צלזיוס. למרבה הצער, עדכון של הדו"ח בשנת 2024 מציג תמונה עגומה.
+איור 8.5: קצב בירוא היערות בעבר ובהווה, והקצב הנדרש עד שנת 2030 על מנת לעמוד ביעד של התחממות גלובלית מירבית של 1.5 מעלות צלזיוס. למרבה הצער, עדכון של הדו"ח בשנת 2024 מציג תמונה עגומה.
 
 מקור – Forest Declaration Assessment Partners (2023) [www.forestdeclaration.org](http://www.forestdeclaration.org); Reprinted with permission.
 ```
@@ -304,9 +308,9 @@ flow);[^67] וכן לזיהום מקורות מים במשך מספר שנים �
 height: 400px
 name: fig 8-6
 ---
-איור 8.6: תמונת לווין של שריפות (אזורים אדומים) ברחבי העולם ב-19 בספטמבר 2019.
+איור 8.6: תמונת לווין של שריפות (אזורים אדומים) ברחבי העולם במועד מייצג מהשנים האחרונות, ה-19.9.2019.
 
-מקור – NASA, [Worldview](https://worldview.earthdata.nasa.gov/?v=-343.1907259552927,-151.60588405379724,268.17007744076045,138.4720804742259&l=Reference_Labels_15m(hidden),Reference_Features_15m(hidden),Coastlines_15m,VIIRS_SNPP_Thermal_Anomalies_375m_Day(hidden),VIIRS_SNPP_Thermal_Anomalies_375m_Night,VIIRS_SNPP_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=false&t=2019-09-07-T15%3A25%3A24Z) ; Reprinted with permission.
+מקור – NASA, Worldview <https://worldview.earthdata.nasa.gov/?v=-343.1907259552927,-151.60588405379724,268.17007744076045,138.4720804742259&l=Reference_Labels_15m(hidden),Reference_Features_15m(hidden),Coastlines_15m,VIIRS_SNPP_Thermal_Anomalies_375m_Day(hidden),VIIRS_SNPP_Thermal_Anomalies_375m_Night,VIIRS_SNPP_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=false&t=2019-09-07-T15%3A25%3A24Z> ; Reprinted with permission.
 ```
 
 ### 8.4.3 פגיעה ביערות ושינויי אקלים
